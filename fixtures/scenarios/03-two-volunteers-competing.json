@@ -1,0 +1,28 @@
+[
+  {
+    "eventId": "compete-e1",
+    "donationId": "d-compete-1",
+    "pickupTime": "2026-08-16T12:00:00.000Z",
+    "location": { "lat": 37.7749, "lng": -122.4194 },
+    "source": "web",
+    "timestamp": "2026-08-16T09:00:00.000Z"
+  },
+  {
+    "eventId": "compete-e2",
+    "donationId": "d-compete-1",
+    "volunteerId": "v-compete-a",
+    "pickupTime": "2026-08-16T12:10:00.000Z",
+    "location": { "lat": 37.7749, "lng": -122.4194 },
+    "source": "mobile",
+    "timestamp": "2026-08-16T09:10:00.000Z"
+  },
+  {
+    "eventId": "compete-e3",
+    "donationId": "d-compete-1",
+    "volunteerId": "v-compete-b",
+    "pickupTime": "2026-08-16T12:02:00.000Z",
+    "location": { "lat": 37.7749, "lng": -122.4194 },
+    "source": "web",
+    "timestamp": "2026-08-16T09:12:00.000Z"
+  }
+]

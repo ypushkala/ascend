@@ -1,0 +1,28 @@
+[
+  {
+    "eventId": "dup-e1",
+    "donationId": "d-dup-1",
+    "pickupTime": "2026-08-16T12:00:00.000Z",
+    "location": { "lat": 37.7749, "lng": -122.4194 },
+    "source": "web",
+    "timestamp": "2026-08-16T09:00:00.000Z"
+  },
+  {
+    "eventId": "dup-e2",
+    "donationId": "d-dup-1",
+    "volunteerId": "v-dup-1",
+    "pickupTime": "2026-08-16T12:05:00.000Z",
+    "location": { "lat": 37.7749, "lng": -122.4194 },
+    "source": "mobile",
+    "timestamp": "2026-08-16T09:05:00.000Z"
+  },
+  {
+    "eventId": "dup-e2",
+    "donationId": "d-dup-1",
+    "volunteerId": "v-dup-1",
+    "pickupTime": "2026-08-16T12:05:00.000Z",
+    "location": { "lat": 37.7749, "lng": -122.4194 },
+    "source": "mobile",
+    "timestamp": "2026-08-16T09:05:00.000Z"
+  }
+]

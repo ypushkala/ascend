@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+
+# Internal project instructions / problem statement — not part of the public submission.
+/CLAUDE.md
+/docs/PROBLEM.md
